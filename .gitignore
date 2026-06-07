@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# Local-only backups / state / secrets (never publish)
+_checkpoints/
+talent_tree_state.json
+license.json
+keyring.dat
+lore.dat
+lore.json
