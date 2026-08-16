@@ -1,3 +1,4 @@
+<img width="3024" height="1209" alt="IMG_3298" src="https://github.com/user-attachments/assets/6fa83f65-fbda-45bc-b35e-d51bf2c5b30c" />
 # Concept_Staff
 UCSD Cogsci 18 - Final Project - score: over 100% 
 
